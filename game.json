@@ -1,0 +1,12 @@
+{
+  "id": "snake",
+  "name": "Snake Game",
+  "version": "1.0.0",
+  "entry": "index.html",
+  "width": 400,
+  "height": 400,
+  "communication": {
+    "eventsOut": ["GAME_READY", "GAME_OVER", "PLAYER_SCORE"],
+    "eventsIn": ["START_GAME", "PAUSE_GAME", "RESET_GAME"]
+  }
+}
